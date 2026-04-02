@@ -2,7 +2,7 @@ document.getElementById("btnTitulo").addEventListener("click", function(){
 
 let titulo = document.getElementById("titulo").textContent;
 
-document.getElementById("resultado").value = titulo;
+document.getElementById("inputTitulo").value = titulo;
 
 });
 

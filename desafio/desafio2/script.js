@@ -27,7 +27,7 @@ li.classList.add("concluida");
 let span = document.createElement("span");
 span.textContent = tarefa.texto;
 
-/* marcar concluída */
+/* Marcar concluída */
 
 span.addEventListener("click", function(){
 
@@ -39,12 +39,12 @@ renderizar();
 
 });
 
-/* botões */
+/* Botões */
 
 let div = document.createElement("div");
 div.className = "acoes";
 
-/* editar */
+/* Editar */
 
 let btnEditar = document.createElement("button");
 btnEditar.textContent = "Editar";
@@ -62,7 +62,7 @@ renderizar();
 
 });
 
-/* excluir */
+/* Excluir */
 
 let btnExcluir = document.createElement("button");
 btnExcluir.textContent = "Excluir";
@@ -92,7 +92,7 @@ atualizarContador();
 
 }
 
-/* adicionar tarefa */
+/* Adicionar tarefa */
 
 document.getElementById("btnAdicionar").addEventListener("click", function(){
 
@@ -113,6 +113,6 @@ input.value="";
 
 });
 
-/* carregar tarefas salvas */
+/* Carregar tarefas salvas */
 
 renderizar();

@@ -1,6 +1,6 @@
 // ALTERAR TÍTULO
 
-document.getElementById("btnModo").addEventListener("click", function(){
+document.getElementById("btnTitulo").addEventListener("click", function(){
 
 document.getElementById("titulo").textContent = "Minhas Tarefas de Estudo";
 

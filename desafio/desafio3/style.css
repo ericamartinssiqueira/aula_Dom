@@ -1,0 +1,141 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Fundo */
+body {
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+/* Container */
+.container {
+  width: 400px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Formulário */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+input:focus {
+  border-color: #007BFF;
+  outline: none;
+}
+
+/* Base dos botões */
+button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* Botão Cadastrar */
+#btnCadastrar {
+  background: #436fa1;
+  color: white;
+}
+
+.btnCadastrar:hover {
+  background: #0056b3;
+}
+
+/* Botão mostrar lista */
+#btnMostrar {
+  background: #28a745;
+  color: white;
+  margin-bottom: 15px;
+}
+
+#btnMostrar:hover {
+  background: #1e7e34;
+}
+
+/* Área da lista */
+#areaLista {
+  margin-top: 10px;
+  padding-top: 15px;
+  border-top: 2px solid #eee;
+}
+
+/* Contador */
+#contador {
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #555;
+}
+
+/* Lista */
+ul {
+  list-style: none;
+}
+
+/* Item */
+li {
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Texto */
+li span {
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* Ações */
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+/* Botões com ícone */
+.btnEditar {
+  background: rgb(212, 212, 77);
+  color: black;
+}
+
+.btnEditar:hover {
+  background: yellowgreen;
+}
+
+.btnExcluir {
+  background: rgb(219, 100, 100);
+  color: black;
+}
+
+.btnExcluir:hover {
+  background: rgb(255, 0, 0);
+}
